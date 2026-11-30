@@ -1,5 +1,6 @@
 # Практическое задание с самопроверкой «Работа с данными (DDL/DML)»
 ## Задание 1
-Запросы на создание учётной записи sys_temp и получение списка пользователей в базе данных (скриншот):
+Запрос на получение списка пользователей в базе данных (скриншот):
 
-<img width="645" height="308" alt="изображение" src="https://github.com/user-attachments/assets/d0b24bde-b7eb-4f55-a7bd-42fd0127cf59" />
+<img width="426" height="229" alt="изображение" src="https://github.com/user-attachments/assets/df3e0834-f945-4e55-9b9d-ae09c10fa68c" />
+
